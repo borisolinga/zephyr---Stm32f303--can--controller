@@ -1,0 +1,3 @@
+mainmenu "CAN Controller"
+
+source "Kconfig.zephyr"
