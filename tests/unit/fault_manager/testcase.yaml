@@ -1,0 +1,7 @@
+tests:
+  can_controller.fault_manager:
+    tags:
+      - unit
+      - fault_manager
+    platform_allow:
+      - native_sim
