@@ -1,0 +1,7 @@
+tests:
+  can_controller.state_machine:
+    tags:
+      - unit
+      - state_machine
+    platform_allow:
+      - native_sim
