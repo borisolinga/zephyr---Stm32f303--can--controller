@@ -1,0 +1,7 @@
+tests:
+  can_controller.controller:
+    tags:
+      - unit
+      - controller
+    platform_allow:
+      - native_sim

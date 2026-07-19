@@ -15,6 +15,7 @@ enum controller_event {
     EVENT_START,
     EVENT_STOP, 
     EVENT_RESET_FAULT
+    EVENT_FAULT_DETECTED
 };
 
 enum state_machine_result {
