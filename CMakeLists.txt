@@ -9,6 +9,7 @@ target_sources(app PRIVATE
     application/state_machine.c
     application/fault_manager.c
     application/controller.c
+    domain/distance_measurement.c
 )
 
 target_include_directories(app PRIVATE

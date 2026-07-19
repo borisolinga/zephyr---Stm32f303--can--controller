@@ -14,7 +14,7 @@ enum controller_event {
     EVENT_INIT_COMPLETED,
     EVENT_START,
     EVENT_STOP, 
-    EVENT_RESET_FAULT
+    EVENT_RESET_FAULT,
     EVENT_FAULT_DETECTED
 };
 

@@ -1,0 +1,7 @@
+tests:
+  can_controller.distance_measurement.unit:
+    tags:
+      - unit
+      - hcsr04
+      - distance
+    type: unit
