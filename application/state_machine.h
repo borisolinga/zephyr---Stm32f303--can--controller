@@ -13,7 +13,8 @@ enum controller_state {
 enum controller_event {
     EVENT_INIT_COMPLETED,
     EVENT_START,
-    EVENT_STOP, 
+    EVENT_STOP,
+    EVENT_FAULT_DETECTED,
     EVENT_RESET_FAULT
 };
 

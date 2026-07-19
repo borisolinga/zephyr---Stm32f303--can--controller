@@ -8,6 +8,7 @@ target_sources(app PRIVATE
     src/main.c
     application/state_machine.c
     application/fault_manager.c
+    application/controller.c
 )
 
 target_include_directories(app PRIVATE
